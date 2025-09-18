@@ -1,0 +1,24 @@
+# Volumes / données runtime
+docservers/
+backups/
+data/
+*/data/
+*/db/
+
+# Dumps et fichiers sensibles
+*.sql
+*.sql.gz
+*.tar
+*.tar.gz
+.env
+*.env
+config/*secret*.yml
+config/*secret*.ini
+config/*secret*.php
+
+# Divers
+*.log
+*.pid
+.DS_Store
+.vscode/
+.idea/
